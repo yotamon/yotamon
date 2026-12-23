@@ -19,4 +19,4 @@ TypeScript, React, Next.js, Node.js, PostgreSQL, APIs and third-party integratio
 
 ## Links
 
-[Portfolio and CV](https://cart-shift.com/en/yotam) · [LinkedIn](https://www.linkedin.com/in/yotam-faraggi) · [Email](mailto:yotamon@gmail.com)
+[Portfolio and CV](https://yotamfaraggi.com) · [LinkedIn](https://www.linkedin.com/in/yotam-faraggi) · [Email](mailto:yotamon@gmail.com)
